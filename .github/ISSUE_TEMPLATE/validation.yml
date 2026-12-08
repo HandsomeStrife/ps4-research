@@ -1,0 +1,38 @@
+name: Validate or reproduce a result
+description: Report an independent check, agreement, or discrepancy.
+title: "[Validation] <claim or experiment>"
+labels: [validation]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Public claim or experiment ID
+      description: Link the file/line or data/experiments.csv row.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Independent method
+      description: Explain your static derivation, host test, or emulator setup without proprietary bytes.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result and scope
+      description: Include agreement/disagreement, exact input class, and remaining uncertainty.
+    validations:
+      required: true
+  - type: input
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Command, synthetic fixture, or public test name. Do not attach firmware.
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Sanitisation
+      options:
+        - label: This report contains no firmware, keys, console-unique data, private paths, or proprietary logs.
+          required: true

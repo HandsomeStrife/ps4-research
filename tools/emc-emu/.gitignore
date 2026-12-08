@@ -1,0 +1,28 @@
+# Private, non-distributable firmware inputs (supply your own, legally obtained).
+private/
+*.bin
+
+# Generated analysis outputs and results (reproduce them locally).
+battery.json
+regmap1400.json
+sweep-findings.json
+reads-next.json
+reads_next.json
+*-findings.json
+
+# Sweep / continuous-driver output and caches.
+emc-sweep-out/
+emc-continuous/
+seen.json
+novelty.log
+
+# Sweep temp dir used in the README example.
+.sweep-tmp/
+
+# Local virtualenv.
+.venv/
+venv/
+
+# Python caches.
+__pycache__/
+*.pyc

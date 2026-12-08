@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research record, please cite the project and the specific result you build on."
+title: "PS4 boot-persistence research"
+type: dataset
+authors:
+  - name: HandsomeStrife
+date-released: "2026-12-08"
+url: "https://github.com/HandsomeStrife/ps4-research"
+repository-code: "https://github.com/HandsomeStrife/ps4-research"
+license: MIT
+keywords:
+  - PlayStation 4
+  - reverse engineering
+  - secure boot
+  - SAMU
+  - EMC
+  - firmware security

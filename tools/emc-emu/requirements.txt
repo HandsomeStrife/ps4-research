@@ -1,0 +1,4 @@
+# Runtime dependencies for the emc-emu offline EMC IPL emulator harness.
+# Install into a virtualenv:  python3 -m pip install -r requirements.txt
+unicorn>=2.0,<3
+capstone>=5.0,<6

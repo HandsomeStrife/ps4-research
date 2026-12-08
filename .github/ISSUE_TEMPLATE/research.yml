@@ -1,0 +1,24 @@
+name: Research lead or correction
+description: Propose a new analysis or correct an interpretation.
+title: "[Research] <topic>"
+labels: [research]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Question and expected evidence
+      description: What would confirm or refute the hypothesis? Emulator ideas must state their model limits.
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: Relationship to existing work
+      description: Cite public notes/data and explain why this is not a repeated exact-case experiment.
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Scope and safety
+      options:
+        - label: The proposal contains no proprietary/private material and no operational flash-write instructions.
+          required: true

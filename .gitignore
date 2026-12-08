@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+
+# Never commit proprietary or console-private inputs.
+private/
+*.bin
+*.elf
+*.pup
+*.dump
+*.img
+*.iso
+
+# Emulator/fuzzer output.
+out/
+tools/emc-emu/out/
+tools/emc-emu/private/

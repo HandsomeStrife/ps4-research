@@ -1,0 +1,35 @@
+name: publish-wiki
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "wiki/**"
+      - "scripts/export_wiki.py"
+      - ".github/workflows/wiki.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Export wiki source
+        run: python scripts/export_wiki.py wiki-new
+      - name: Publish GitHub wiki
+        env:
+          WIKI_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git clone "https://x-access-token:${WIKI_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" wiki-public
+          rsync -a --delete --exclude='.git' wiki-new/ wiki-public/
+          git -C wiki-public config user.name "github-actions[bot]"
+          git -C wiki-public config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C wiki-public add -A
+          if git -C wiki-public diff --cached --quiet; then
+            echo "Wiki already up to date"
+            exit 0
+          fi
+          git -C wiki-public commit -m "Update research wiki"
+          git -C wiki-public push origin HEAD:master
