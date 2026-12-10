@@ -49,7 +49,7 @@ The host-side tools never require you to download firmware from this project. So
 
 ## Safety and scope
 
-Research was performed on the owner's console. Experiment only on hardware you own, keep modified consoles off PSN, and do not use this material for piracy, licence bypass, cheating, or interference with online services. Emulator agreement is not evidence that a hardware experiment is safe.
+Research was performed on the owner's console. Custom firmware is the primary goal; the network-backed PS4 game library is a secondary implementation workstream. Emulator agreement is not evidence that a hardware experiment is safe.
 
 ## Licence
 

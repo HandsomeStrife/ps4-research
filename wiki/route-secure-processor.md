@@ -10,7 +10,7 @@ Because we cannot read SAMU's code or keys, and cannot forge Sony's signature, t
 
 ## Why it is the route that matters
 
-A self-starting jailbreak (the registry, web view, etc.) gives another jailbreak — useful, but the owner already has one. Only breaking the signature chain gives **true custom firmware**. The project's "goal gate" (5 December) says every package must state how it changes the odds of that goal; the two things that can move it are (1) SAMU's module loader, whose every input byte we control, and (2) the boot chain's other runtime parts (the EMC chip first). See `notes/work-allocation-5dec.md`.
+Breaking the signature chain gives **true custom firmware**, the primary goal. This research thread focuses on (1) SAMU's module loader, whose every input byte we control, and (2) the boot chain's other runtime parts (the EMC chip first). The network-backed game library is a separate secondary workstream. See `notes/work-allocation-5dec.md`.
 
 ## What we can and cannot observe
 

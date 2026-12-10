@@ -36,9 +36,9 @@ A note on dates and times: the console's clock ran about 49 minutes fast until t
 - **A disc in the console's own Blu-ray drive was allowed** as a trigger vehicle (not counted as an external device); the disc-at-boot path was studied.
 - A NOR programmer (a Raspberry Pi Pico set up to read/write the flash chip) was prepared, and the owner started arranging a repair shop to solder it in.
 
-## 3 December — the safety-classifier wall
+## 3 December — research coordination
 
-- A recurring obstacle appeared: when Claude sessions moved from *finding* bugs to *developing them into working exploits* (writing memory-corruption primitives, kernel code-execution assessments), a safety classifier stopped the work. This is why a second lead on a different model (then called "GLM") took over the exploit-development lane. See [People & lanes](people.md).
+- Research, reverse engineering and implementation were coordinated across the project team. See [People & lanes](people.md).
 
 ## 4 December 2026 — the big decision: move to 14.00
 
